@@ -1,0 +1,18 @@
+[project]
+name = "yandex-direct-mcp"
+version = "0.2.0"
+description = "MCP server exposing Yandex Direct API v5 to Claude — full campaign management"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.2.0",
+    "httpx>=0.27.0",
+]
+
+[project.scripts]
+yandex-direct-mcp = "server:mcp.run"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

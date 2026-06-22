@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# Secrets — НИКОГДА не коммитить токены
+.env
+.env.*
+*token*
+secrets.*
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
